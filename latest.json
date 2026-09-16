@@ -1,12 +1,13 @@
 {
-  "version": "1.4.7",
-  "downloadUrl": "https://github.com/akaleevrard-stack/labcentral-updates/releases/download/v1.4.7/LabCentral.Pro.v1.4.7.apk",
+  "version": "1.4.8",
+  "downloadUrl": "https://github.com/akaleevrard-stack/labcentral-updates/releases/download/v1.4.8/LabCentral.Pro.v1.4.8.apk",
   "changelog": [
-    "Infos du laboratoire obligatoires au démarrage",
-    "Système de projets : choix du projet à l'ouverture + chantier prérempli",
-    "Code échantillon sur les PV (PDF/Excel) et dans le nom des fichiers",
-    "Identifiant du laboratoire (labId) affiché sur tous les documents",
-    "Licence utilisable sur plusieurs appareils du même labo"
+    "Résultats en direct pendant la saisie (barre fixe, plus besoin de « Voir le PV »)",
+    "Proctor : densité sèche estimée en temps réel, sans attendre le séchage à l'étuve",
+    "Infos du laboratoire conservées après chaque mise à jour",
+    "Nouvel essai : infos, constantes d'étalonnage et choix des tamis conservés",
+    "Code échantillon et identifiant du labo sur les PV/Excel + noms de fichiers",
+    "Fonctionne hors ligne (projets mis en cache)"
   ],
-  "date": "2026-09-14"
+  "date": "2026-09-11"
 }
