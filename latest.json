@@ -1,12 +1,11 @@
 {
-  "version": "2.5.4",
-  "downloadUrl": "https://github.com/akaleevrard-stack/labcentral-updates/releases/download/v2.5.4/Labcentralpro.2.5.4.apk",
+  "version": "2.6.1",
+  "downloadUrl": "https://github.com/akaleevrard-stack/labcentral-updates/releases/download/v2.6.1/Labcentralpro.2.6.1.apk",
   "changelog": [
-    "Nouvel accueil, barre de navigation du bas, choix de l'essai en grille avec recherche",
-    "Connexion par code PIN avec les comptes du Desktop, choix du chantier",
-    "Seuils de spécification et verdict Conforme / Non conforme (saisie, PV, Registre, PDF, Excel)",
-    "Brouillon d'essai repris automatiquement, envoi automatique au retour du réseau",
-    "Proctor : γd max et w opt lus au sommet de la courbe"
+    "Rapport du jour : essais du jour repris tout seuls, étapes des essais en cours, activités chantier, envoi au chef de laboratoire et texte WhatsApp",
+    "Nouvel essai : Température de l'enrobé (TEB)",
+    "Utilisation gratuite sans code de licence, jusqu'à l'aperçu du PV",
+    "Corrections et améliorations des PV et des exports Excel"
   ],
-  "date": "2026-11-30"
+  "date": "2026-12-17"
 }
