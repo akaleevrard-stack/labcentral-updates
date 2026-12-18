@@ -1,11 +1,11 @@
 {
-  "version": "2.6.1",
-  "downloadUrl": "https://github.com/akaleevrard-stack/labcentral-updates/releases/download/2.6.1/LabCen.Pro.2.6.1.apk",
+  "version": "2.6.5",
+  "downloadUrl": "https://github.com/akaleevrard-stack/labcentral-updates/releases/download/v2.6.5/LabCentral_Pro_v2.6.5.apk",
   "changelog": [
-    "Rapport du jour : essais du jour repris tout seuls, étapes des essais en cours, activités chantier, envoi au chef de laboratoire et texte WhatsApp",
-    "Nouvel essai : Température de l'enrobé (TEB)",
-    "Utilisation gratuite sans code de licence, jusqu'à l'aperçu du PV",
-    "Corrections et améliorations des PV et des exports Excel"
+    "Minute d'essai en PDF : données saisies en bleu, calculs détaillés étape par étape avec leurs formules, courbes, visas, empreinte de la saisie",
+    "Éditions de la minute : une correction après la sortie de la minute demande un motif et produit l'édition suivante",
+    "Matériel utilisé : moules, presse, balance et étuve choisis dans le registre du labo, valeurs remplies toutes seules, alerte si l'étalonnage est dépassé",
+    "Corrections et améliorations"
   ],
-  "date": "2026-12-17"
+  "date": "2026-12-18"
 }
