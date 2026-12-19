@@ -1,11 +1,11 @@
 {
-  "version": "2.6.5",
-  "downloadUrl": "https://github.com/akaleevrard-stack/labcentral-updates/releases/download/v2.6.5/LabCentral.Pro.v2.6.5.apk",
+  "version": "2.6.8",
+  "downloadUrl": "https://github.com/akaleevrard-stack/labcentral-updates/releases/download/v2.6.8/LabCentral.Pro.v2.6.8.apk",
   "changelog": [
-    "Minute d'essai en PDF : données saisies en bleu, calculs détaillés étape par étape avec leurs formules, courbes, visas, empreinte de la saisie",
-    "Éditions de la minute : une correction après la sortie de la minute demande un motif et produit l'édition suivante",
-    "Matériel utilisé : moules, presse, balance et étuve choisis dans le registre du labo, valeurs remplies toutes seules, alerte si l'étalonnage est dépassé",
+    "Les PV suivent le modèle de PV réglé par le chef de laboratoire sur le Desktop (en-tête, identification, mentions, signataires)",
+    "Numéro de PV attribué automatiquement, toujours le même pour un même essai (si le labo numérote ses PV)",
+    "Champs d'identification en plus (profondeur, nature, client…) quand le modèle du labo les demande",
     "Corrections et améliorations"
   ],
-  "date": "2026-12-18"
+  "date": "2026-12-19"
 }
