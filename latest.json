@@ -1,11 +1,11 @@
 {
-  "version": "2.6.8",
-  "downloadUrl": "https://github.com/akaleevrard-stack/labcentral-updates/releases/download/v2.6.8/LabCentral.Pro.v2.6.8.apk",
+  "version": "2.7.2",
+  "downloadUrl": "https://github.com/akaleevrard-stack/labcentral-updates/releases/download/v2.7.2/LabCentral.Pro.v2.7.2.apk",
   "changelog": [
-    "Les PV suivent le modèle de PV réglé par le chef de laboratoire sur le Desktop (en-tête, identification, mentions, signataires)",
-    "Numéro de PV attribué automatiquement, toujours le même pour un même essai (si le labo numérote ses PV)",
-    "Champs d'identification en plus (profondeur, nature, client…) quand le modèle du labo les demande",
+    "Tamis suivis un par un : la série choisie signale un tamis à revoir (étalonnage dépassé ou hors service), sans bloquer la saisie",
+    "Minute d'essai : les tamis de la série apparaissent dans le tableau du matériel",
+    "Connexion sécurisée à la base du laboratoire, sans rien à saisir",
     "Corrections et améliorations"
   ],
-  "date": "2026-12-19"
+  "date": "2026-12-20"
 }
