@@ -1,11 +1,11 @@
 {
-  "version": "2.7.2",
-  "downloadUrl": "https://github.com/akaleevrard-stack/labcentral-updates/releases/download/v2.7.2/LabCentral.Pro.v2.7.2.apk",
+  "version": "2.7.4",
+  "downloadUrl": "https://github.com/akaleevrard-stack/labcentral-updates/releases/download/v2.7.4/LabCentral.Pro.v2.7.4.apk",
   "changelog": [
-    "Tamis suivis un par un : la série choisie signale un tamis à revoir (étalonnage dépassé ou hors service), sans bloquer la saisie",
-    "Minute d'essai : les tamis de la série apparaissent dans le tableau du matériel",
-    "Connexion sécurisée à la base du laboratoire, sans rien à saisir",
+    "Rapport du jour : un seul rapport pour tout le labo, écrit à plusieurs depuis les téléphones et le Desktop",
+    "Chaque ligne est signée, modifiable par tous, et part toute seule (même hors ligne : au retour du réseau)",
+    "Journée clôturée par le chef de labo : rapport en lecture seule",
     "Corrections et améliorations"
   ],
-  "date": "2026-12-20"
+  "date": "2026-12-22"
 }
